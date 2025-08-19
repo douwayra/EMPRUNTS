@@ -1,0 +1,23 @@
+# Architecture 3-tiers et microservices
+
+```
++---------------------+         +---------------------+         +---------------------+
+|  Couche Présentation| <-----> |   Couche Métier     | <-----> |   Couche Données    |
+|  (Front-end Web)    |   API   |  (Microservices)    |   ORM   |  (Bases de données) |
++---------------------+         +---------------------+         +---------------------+
+         |                                 |                                 |
+         |                                 |                                 |
+         |         +-------------------+   |   +-------------------+         |
+         |         | Service Catalogue |<------>|  DB Catalogue     |         |
+         |         +-------------------+   |   +-------------------+         |
+         |                                 |                                 |
+         |         +-------------------+   |   +-------------------+         |
+         |         | Service Emprunts  |<------>|  DB Emprunts       |        |
+         |         +-------------------+   |   +-------------------+         |
+```
+
+- Les flèches représentent la communication via API REST (JSON).
+- Chaque microservice possède sa propre base de données.
+- Le front-end communique uniquement via les APIs exposées.
+
+(Schéma à adapter en PNG pour présentation graphique)

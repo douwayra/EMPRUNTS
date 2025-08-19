@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #f7f7f7; }
+header { background: #2d3e50; color: #fff; padding: 1em 2em; }
+nav { margin-top: 1em; }
+nav button { margin-right: 1em; padding: 0.5em 1em; border: none; background: #4a90e2; color: #fff; border-radius: 4px; cursor: pointer; }
+nav button:hover { background: #357ab8; }
+main { padding: 2em; }
+.card { background: #fff; border-radius: 6px; box-shadow: 0 2px 8px #0001; margin-bottom: 1.5em; padding: 1.5em; }
+.list { display: flex; flex-wrap: wrap; gap: 1em; }
+.list .card { flex: 1 1 300px; min-width: 250px; }
+form { display: flex; flex-direction: column; gap: 1em; max-width: 400px; }
+form input, form select { padding: 0.5em; border-radius: 4px; border: 1px solid #ccc; }
