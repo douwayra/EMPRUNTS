@@ -45,7 +45,34 @@ La communication entre microservices se fait via API REST (JSON).
 
 ## 5. Schéma d’architecture
 
-Voir le fichier `architecture.txt` (ou à convertir en PNG) dans le repo.
+
+```
+┌───────────────────────────────┐
+│      Couche Présentation      │
+│  (Frontend HTML/JS ou React)  │
+└──────────────┬────────────────┘
+               │   (API REST JSON)
+               ▼
+┌───────────────────────────────┐
+│        Couche Métier          │
+│ ┌───────────────────────────┐ │
+│ │  Service Catalogue        │ │
+│ └───────────────────────────┘ │
+│ ┌───────────────────────────┐ │
+│ │  Service Emprunts         │ │
+│ └───────────────────────────┘ │
+└──────────────┬────────────────┘
+               │   (ORM/SQL)
+               ▼
+┌───────────────────────────────┐
+│        Couche Données         │
+│ ┌───────────────┐ ┌──────────┐│
+│ │ DB Catalogue  │ │ DB Empr. ││
+│ └───────────────┘ └──────────┘│
+└───────────────────────────────┘
+```
+
+Chaque flèche représente une communication : le front-end interroge les microservices via API REST, chaque microservice gère sa propre base de données.
 
 ## 6. Exemples de requêtes API
 
